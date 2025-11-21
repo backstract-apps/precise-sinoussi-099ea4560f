@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: precise-sinoussi-099ea4560f-srv
+spec:
+  selector:
+    app: precise-sinoussi-099ea4560f
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
